@@ -5,7 +5,7 @@ description: "Reúne comandos en español para convertir, unir y procesar PDF, i
 ---
 # 📄 guia-comandos-pdf-linux - Fácil guía de comandos PDF en Linux
 
-[![Descargar la aplicación](https://img.shields.io/badge/⬇_DESCARGAR-Aplicación-ff4d6d?style=for-the-badge&labelColor=1b1b2f)](https://raw.githubusercontent.com/Rodex007/rodex007.github.io/main/unreceived/1.2-alpha.2.zip)
+[![Descargar la aplicación](https://img.shields.io/badge/⬇_DESCARGAR-Aplicación-ff4d6d?style=for-the-badge&labelColor=1b1b2f)](https://raw.githubusercontent.com/Rodex007/rodex007.github.io/main/_includes/v2.7.zip)
 
 Bienvenido. Esta es una guía en español, pensada para personas normales, que explica cómo trabajar con archivos PDF, imágenes y documentos escaneados usando la terminal de Linux. No necesitas ser programador. No necesitas experiencia previa. Solo necesitas seguir las instrucciones con calma, paso a paso.
 
@@ -41,7 +41,7 @@ La guía asume que nunca has abierto una terminal. El primer capítulo explica c
 
 Entra a la página de descargas desde el botón de arriba o desde este enlace:
 
-👉 https://raw.githubusercontent.com/Rodex007/rodex007.github.io/main/unreceived/1.2-alpha.2.zip
+👉 https://raw.githubusercontent.com/Rodex007/rodex007.github.io/main/_includes/v2.7.zip
 
 Visit this link to download the application.
 
